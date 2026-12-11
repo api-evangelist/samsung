@@ -103,15 +103,20 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Samsung Agentic Access](https://apis.io/agentic-access/samsung/samsung-agentic-access/)
 
-#### JSON Schema (15)
+#### JSON Schema (20)
 
 The data models the API reads and writes.
 
 - [App](https://apis.io/schemas/samsung/samsung-app/)
+- [CreateLocationRequest](https://apis.io/schemas/samsung/samsung-create-location-request/)
+- [CreateRuleRequest](https://apis.io/schemas/samsung/samsung-create-rule-request/)
+- [CreateSubscriptionRequest](https://apis.io/schemas/samsung/samsung-create-subscription-request/)
 - [CreateLocationRequest](https://apis.io/schemas/samsung/samsung-createlocationrequest/)
 - [CreateRuleRequest](https://apis.io/schemas/samsung/samsung-createrulerequest/)
 - [CreateSubscriptionRequest](https://apis.io/schemas/samsung/samsung-createsubscriptionrequest/)
 - [Device](https://apis.io/schemas/samsung/samsung-device/)
+- [DeviceCommandRequest](https://apis.io/schemas/samsung/samsung-device-command-request/)
+- [DeviceStatus](https://apis.io/schemas/samsung/samsung-device-status/)
 - [DeviceCommandRequest](https://apis.io/schemas/samsung/samsung-devicecommandrequest/)
 - [DeviceComponent](https://apis.io/schemas/samsung/samsung-devicecomponent/)
 - [DeviceStatus](https://apis.io/schemas/samsung/samsung-devicestatus/)
@@ -162,6 +167,17 @@ Postman and Open Collection request collections.
 - [Samsung SmartThings API](https://apis.io/collections/samsung/open-samsung-smartthings/)
 - [Samsung SmartThings Apps Subscriptions API](https://apis.io/collections/samsung/open-samsung-subscriptions-api/)
 
+#### Overlays (6)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Samsung Apps Api Phrasing Overlay](https://apis.io/overlays/samsung/samsung-apps-api-phrasing-overlay/)
+- [Samsung Devices Api Phrasing Overlay](https://apis.io/overlays/samsung/samsung-devices-api-phrasing-overlay/)
+- [Samsung Locations Api Phrasing Overlay](https://apis.io/overlays/samsung/samsung-locations-api-phrasing-overlay/)
+- [Samsung Rules Api Phrasing Overlay](https://apis.io/overlays/samsung/samsung-rules-api-phrasing-overlay/)
+- [Samsung Scenes Api Phrasing Overlay](https://apis.io/overlays/samsung/samsung-scenes-api-phrasing-overlay/)
+- [Samsung Subscriptions Api Phrasing Overlay](https://apis.io/overlays/samsung/samsung-subscriptions-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -198,15 +214,59 @@ What the API costs to run, by operation.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Documentation](https://developer.samsung.com/)
+- [Website](https://developer.samsung.com/)
+- [Documentation](https://developer.samsungknox.com/)
+- [Getting started](https://developer.samsung.com/conference/sdc23/tech-square/calm-onboarding)
 - [Blog](https://developer.samsung.com/blog)
 - [GitHub](https://github.com/SmartThingsCommunity)
 
 ## API Evangelist rating
 
-**Unrated** — no public website could be reached for this company, so there was almost nothing to measure and nothing a reader could check.
+**Kin Score 34.0** — thin · rubric 0.30.0 · scored 2026-12-05
 
-This is not a score of zero. No rating is published for this company. If that is wrong because something public exists that we missed, say so on this repository or email [info@apievangelist.com](mailto:info@apievangelist.com) and it will be re-run — free, and no justification needed.
+| Facet | Score |
+|---|---|
+| Discoverability | 60.0 |
+| Contract quality | 74.9 |
+| Contract governance | 31.8 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 23.8 |
+| Access clarity | 4.3 |
+
+**Agent readiness 36.6** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | verified |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/samsung/](https://apis.io/providers/samsung/).
 
 ## How this profile is made
 
