@@ -91,6 +91,12 @@ Everything profiled for Samsung is published on APIs.io rather than in this repo
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Samsung Webhooks](https://apis.io/asyncapis/samsung/samsung-webhooks/)
+
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -216,7 +222,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://developer.samsung.com/)
 - [Documentation](https://developer.samsungknox.com/)
-- [Getting started](https://developer.samsung.com/conference/sdc23/tech-square/calm-onboarding)
+- [Getting started](https://developer.smartthings.com/docs/getting-started/architecture-of-smartthings#__docusaurus_skipToContent_fallback)
 - [Blog](https://developer.samsung.com/blog)
 - [GitHub](https://github.com/SmartThingsCommunity)
 
